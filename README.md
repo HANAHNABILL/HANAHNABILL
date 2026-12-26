@@ -23,7 +23,7 @@
 | Project | What it does | Built with |
 |---|---|---|
 | [**Machinify**](https://drive.google.com/file/d/1_hiCEWdComRPy_9rd-fTOQ2kr8m1ZXpi/view) | Real-time bearing health monitoring with 8 FreeRTOS tasks and a Python ML server | ESP32, C++, FreeRTOS, Python |
-| [**HayaH Hotel**](https://github.com/HANAHNABILL/HayaHHotel) | Booking platform for a real client, celebrating Nubian culture | Node.js, MongoDB, AWS |
+| [**Nagada**]([https://github.com/HANAHNABILL/HayaHHotel](https://github.com/HANAHNABILL/Nagada.git)) | heritage textiles brand inspired by the weaving tradition of Naqada on the Nile.| HTML, CSS, Vercal |
 | [**Your Plant**](https://www.youtube.com/watch?v=ocp0MQdVx64) | Mobile app that diagnoses plant diseases from photos | CNN, Flask, Firebase |
 | [**My Book**](https://www.youtube.com/watch?v=iR-N_hmyTxk) | Desktop bookstore management system | JavaFX |
 
